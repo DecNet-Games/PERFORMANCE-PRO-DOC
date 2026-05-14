@@ -1,8 +1,11 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
-theme: just-the-docs
+title: Performance Pro
+description: The ultimate performance optimization suite for Unity. Save days of manual work with automated LODs, texture compression, and draw call reduction.
+remote_theme: just-the-docs/just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://decnet-games.github.io
+baseurl: /PERFORMANCE-PRO-DOC
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Unity Asset Store: https://assetstore.unity.com/
+  Support: https://github.com/DecNet-Games/PERFORMANCE-PRO-DOC/issues
+
