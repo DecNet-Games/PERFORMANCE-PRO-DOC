@@ -12,7 +12,7 @@ permalink: /
 Stop fighting the Profiler. Start shipping.
 {: .fs-6 .fw-300 }
 
-[Get it on Asset Store](https://assetstore.unity.com/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 } [Getting Started]({{ site.baseurl }}/docs/getting-started){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Get it on Asset Store](https://assetstore-fallback.unity.com/packages/tools/utilities/performance-pro-catalyst-380242){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 } [Getting Started]({{ site.baseurl }}/docs/getting-started){: .btn .fs-5 .mb-4 .mb-md-0 }
 
 ---
 
